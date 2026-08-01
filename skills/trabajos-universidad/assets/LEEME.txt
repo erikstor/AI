@@ -1,0 +1,10 @@
+Kit de letra manuscrita de Erik.
+
+  ErikManuscrita-Corregida.ttf  -> la letra digitalizada
+  manuscrito.py                 -> compositor: papel de cuaderno, fracciones,
+                                   limites, radicales y salida PDF
+
+Copia esta carpeta (_kit-manuscrito) dentro de la carpeta de universidad que
+conectes en Cowork. La skill "trabajos-universidad" la busca sola.
+
+Si algun dia corriges la fuente, reemplaza el .ttf aqui y todo sigue igual.

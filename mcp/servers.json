@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "wally-mcp": {
+      "transport": "stdio",
+      "command": "wally-mcp",
+      "args": [],
+      "env": {}
+    }
+  }
+}
