@@ -4,7 +4,7 @@ Respaldo portable de los skills y servidores MCP instalados para Claude Code, Cu
 
 ## Contenido
 
-- `skills/`: copia canonica de 15 skills de usuario, incluidos los personalizados `ts-backend-development`, `wally-hu-writer` y `trabajos-universidad`.
+- `skills/`: copia canonica de 16 skills de usuario, incluidos los personalizados `ts-backend-development`, `wally-hu-writer`, `trabajos-universidad` y `mass-repo-documentation`.
 - `mcp/servers.json`: manifiesto neutral de MCP. Actualmente contiene `wally-mcp`.
 - `scripts/install.js`: instalador multiplataforma sin dependencias npm.
 - `sources.json`: procedencia de skills de terceros y lista de plugins administrados por cada harness.

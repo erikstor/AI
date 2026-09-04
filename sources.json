@@ -12,6 +12,7 @@
     "security-review": "https://github.com/affaan-m/everything-claude-code",
     "security-scan": "https://github.com/affaan-m/everything-claude-code",
     "impeccable": "vendored from the local installation",
+    "mass-repo-documentation": "custom",
     "trabajos-universidad": "custom",
     "ts-backend-development": "custom",
     "wally-hu-writer": "custom"
